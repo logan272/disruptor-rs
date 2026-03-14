@@ -1,0 +1,16 @@
+[package]
+name = "disruptor-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[example]]
+name = "unicast"
+path = "examples/unicast.rs"
+
+[[example]]
+name = "pipeline"
+path = "examples/pipeline.rs"
+
+[[example]]
+name = "diamond"
+path = "examples/diamond.rs"
